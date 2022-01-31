@@ -1,1 +1,1 @@
-**2022 by eNerGy33**
+**© 2022 by eNerGy33**
